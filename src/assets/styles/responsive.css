@@ -1,0 +1,265 @@
+/* 全局响应式样式 */
+
+/* 断点定义 */
+:root {
+  --breakpoint-mobile: 320px;
+  --breakpoint-mobile-lg: 480px;
+  --breakpoint-tablet: 768px;
+  --breakpoint-tablet-lg: 992px;
+  --breakpoint-desktop: 1200px;
+}
+
+/* 基础响应式设置 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* 容器响应式 */
+.container {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* 不同断点下的容器宽度 */
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+/* 网格系统响应式辅助类 */
+.grid-responsive {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .grid-responsive {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .grid-responsive {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .grid-responsive {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* 卡片响应式 */
+.card-responsive {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-responsive:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* 文本响应式 */
+.text-responsive h1 {
+  font-size: 2rem;
+}
+
+.text-responsive h2 {
+  font-size: 1.75rem;
+}
+
+.text-responsive h3 {
+  font-size: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .text-responsive h1 {
+    font-size: 2.5rem;
+  }
+  
+  .text-responsive h2 {
+    font-size: 2rem;
+  }
+  
+  .text-responsive h3 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .text-responsive h1 {
+    font-size: 3rem;
+  }
+  
+  .text-responsive h2 {
+    font-size: 2.5rem;
+  }
+  
+  .text-responsive h3 {
+    font-size: 2rem;
+  }
+}
+
+/* 按钮响应式 */
+.btn-responsive {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 30px;
+  transition: all 0.3s;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-responsive-lg {
+  padding: 12px 30px;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .btn-responsive {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+  
+  .btn-responsive-lg {
+    padding: 10px 24px;
+    font-size: 16px;
+  }
+}
+
+/* 表单响应式 */
+.form-responsive .form-group {
+  margin-bottom: 20px;
+}
+
+.form-responsive label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-responsive input,
+.form-responsive textarea,
+.form-responsive select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* 隐藏/显示响应式辅助类 */
+.hide-mobile {
+  display: none;
+}
+
+.show-mobile {
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .hide-mobile {
+    display: block;
+  }
+  
+  .show-mobile {
+    display: none;
+  }
+}
+
+/* 图像响应式 */
+.img-responsive {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Flex响应式 */
+.flex-responsive {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .flex-responsive {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+/* 间距响应式 */
+.section-responsive {
+  padding: 40px 0;
+}
+
+@media (min-width: 768px) {
+  .section-responsive {
+    padding: 60px 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .section-responsive {
+    padding: 80px 0;
+  }
+}
+
+/* 导航响应式 */
+.nav-responsive {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .nav-responsive {
+    display: flex;
+    gap: 20px;
+  }
+}
+
+/* 移动端菜单按钮 */
+.mobile-menu-btn {
+  display: block;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .mobile-menu-btn {
+    display: none;
+  }
+}
